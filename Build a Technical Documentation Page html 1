@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Python Documentation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <header>Python Basics Guide</header>
+
+    <a class="nav-link" href="#Introduction">Introduction</a>
+    <a class="nav-link" href="#Variables_and_Data_Types">Variables and Data Types</a>
+    <a class="nav-link" href="#Functions">Functions</a>
+    <a class="nav-link" href="#Loops">Loops</a>
+    <a class="nav-link" href="#Modules">Modules</a>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-doc">
+
+    <!-- Section 1 -->
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+
+      <p>Python is a popular programming language known for its simplicity.</p>
+      <p>It is widely used in web development, automation, AI, and data science.</p>
+
+      <code>print("Hello World")</code>
+
+      <ul>
+        <li>Easy to learn</li>
+        <li>Readable syntax</li>
+      </ul>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="main-section" id="Variables_and_Data_Types">
+      <header>Variables and Data Types</header>
+
+      <p>Variables store information in memory.</p>
+      <p>Python supports strings, integers, floats, and booleans.</p>
+
+      <code>name = "Alex"</code>
+      <code>age = 20</code>
+
+      <ul>
+        <li>Strings hold text</li>
+        <li>Integers hold numbers</li>
+      </ul>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="main-section" id="Functions">
+      <header>Functions</header>
+
+      <p>Functions help organize reusable code blocks.</p>
+      <p>They improve readability and maintainability.</p>
+
+      <code>
+def greet():
+    print("Welcome")
+      </code>
+
+      <ul>
+        <li>Functions can take parameters</li>
+        <li>Functions can return values</li>
+      </ul>
+    </section>
+
+    <!-- Section 4 -->
+    <section class="main-section" id="Loops">
+      <header>Loops</header>
+
+      <p>Loops repeat code multiple times.</p>
+      <p>Python provides for loops and while loops.</p>
+
+      <code>
+for i in range(5):
+    print(i)
+      </code>
+
+      <ul>
+        <li>For loops iterate over sequences</li>
+        <li>While loops run while a condition is true</li>
+      </ul>
+    </section>
+
+    <!-- Section 5 -->
+    <section class="main-section" id="Modules">
+      <header>Modules</header>
+
+      <p>Modules allow you to organize code into separate files.</p>
+      <p>Python has many built-in modules ready to use.</p>
+
+      <code>import math</code>
+
+      <ul>
+        <li>Modules improve code organization</li>
+        <li>Libraries extend functionality</li>
+      </ul>
+    </section>
+
+  </main>
+
+</body>
+</html>
